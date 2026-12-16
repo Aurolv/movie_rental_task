@@ -8,6 +8,7 @@
     --input-bg: #EFEFEF;
 
     --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
     --space-md: 1rem;
     --space-lg: 1.5rem;
     --space-xl: 2rem;
@@ -16,7 +17,8 @@
     --font-sm: 0.75rem;
     --font-md: 0.875rem;
     --font-lg: 1rem;
-    --font-xl: 1.75rem;
+    --font-xl: 1.25rem;
+    --font-xxl: 1.75rem;
 
     --radius-md: 1.25rem;
 }
@@ -47,7 +49,7 @@
 .header__title {
     margin: var(--space-lg) 0 var(--space-xl);
     text-align: center;
-    font-size: var(--font-xl);
+    font-size: var(--font-xxl);
     font-style: italic;
     color: var(--bright-text);
 }
@@ -111,8 +113,103 @@
     font-size: var(--font-md);
 }
 
+.nav {
+    width: 88%;
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    padding: var(--space-md) var(--space-xl);
+    background: var(--dark-button);
+    border-radius: var(--radius-md);
+}
+
+.nav__link {
+    color: var(--bright-text);
+    font-size: var(--font-lg);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav__link--active {
+    font-size: var(--font-xl);
+}
+
+.movies-card {
+    width: 88%;
+    padding: var(--space-md) var(--space-xl) var(--space-xxl);
+    background: var(--card-bg);
+    border-radius: var(--radius-md);
+}
+
+.movies-card__title {
+    margin-bottom: var(--space-xl);
+    text-align: center;
+    font-size: var(--font-xl);
+    font-weight: 400;
+}
+
+.movies-card__table-wrapper {
+    overflow-x: auto;
+}
+
+.movies-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 var(--space-sm);
+    text-align: left;
+    white-space: nowrap;
+}
+
+.movies-table__head {
+    padding: 0 var(--space-md);
+    font-size: var(--font-lg);
+}
+
+.movies-table__head--center {
+    text-align: center;
+}
+
+.movies-table__cell {
+    padding: var(--space-sm) var(--space-md);
+    background: var(--background);
+    font-size: var(--font-lg);
+}
+
+.movies-table__cell:first-child {
+    border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+.movies-table__cell--center {
+    text-align: center;
+}
+
+.movies-table__action {
+    padding: 0;
+}
+
+.movies-table__button {
+    width: 100%;
+    padding: var(--space-sm) var(--space-xl);
+    border-radius: 0;
+    font-weight: 700;
+}
+
+.stock-icon {
+    display: block;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0 auto;
+}
+
 @media (max-width: 768px) {
     .login-card {
         width: 80%;
+    }
+
+    .nav,
+    .movies-card {
+        width: 95%;
+        padding-left: var(--space-md);
+        padding-right: var(--space-md);
     }
 }
