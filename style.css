@@ -95,6 +95,8 @@
     color: var(--bright-text);
     font-family: inherit;
     font-size: var(--font-lg);
+    text-align: center;
+    text-decoration: none;
     cursor: pointer;
 }
 
@@ -231,16 +233,64 @@
     font-weight: 700;
 }
 
+.profile-card {
+    width: 88%;
+    padding: var(--space-md) var(--space-xl) var(--space-xl);
+    background: var(--card-bg);
+    border-radius: var(--radius-md);
+}
+
+.profile-card__title {
+    margin-bottom: var(--space-xl);
+    text-align: center;
+    font-size: var(--font-xl);
+    font-weight: 400;
+}
+
+.profile-card__content {
+    display: grid;
+    grid-template-columns: 9rem auto;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-md) var(--space-lg);
+}
+
+.profile-card__avatar {
+    width: 9rem;
+    height: 9rem;
+}
+
+.profile-card__info {
+    list-style: none;
+}
+
+.profile-card__info-item {
+    margin-bottom: var(--space-xs);
+    font-size: var(--font-lg);
+}
+
+.profile-card__button {
+    width: 9rem;
+    font-size: var(--font-md);
+}
+
 @media (max-width: 768px) {
     .login-card {
         width: 80%;
     }
 
     .nav,
-    .movies-card {
+    .movies-card,
+    .profile-card {
         width: 95%;
         padding-left: var(--space-md);
         padding-right: var(--space-md);
+    }
+
+    .profile-card__content {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
     }
 
     .movies-card {
