@@ -98,6 +98,10 @@
     cursor: pointer;
 }
 
+.button--red {
+    background: var(--red-button);
+}
+
 .footer {
     margin-top: auto;
     display: flex;
@@ -201,6 +205,32 @@
     margin: 0 auto;
 }
 
+.time-stepper {
+    display: inline-flex;
+    align-items: center;
+}
+
+.time-stepper__button {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: none;
+    background: var(--dark-button);
+    color: var(--bright-text);
+    font-family: inherit;
+    font-size: var(--font-sm);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.time-stepper__value {
+    width: 3.5rem;
+    line-height: 1.25rem;
+    background: var(--bright-text);
+    text-align: center;
+    font-size: var(--font-sm);
+    font-weight: 700;
+}
+
 @media (max-width: 768px) {
     .login-card {
         width: 80%;
@@ -211,5 +241,25 @@
         width: 95%;
         padding-left: var(--space-md);
         padding-right: var(--space-md);
+    }
+
+    .movies-card {
+        padding-bottom: var(--space-xl);
+    }
+
+    .movies-table__head,
+    .movies-table__cell {
+        padding-left: var(--space-sm);
+        padding-right: var(--space-sm);
+        font-size: var(--font-sm);
+    }
+
+    .movies-table__button {
+        padding: var(--space-sm) var(--space-md);
+        font-size: var(--font-sm);
+    }
+
+    .time-stepper__value {
+        width: 2.5rem;
     }
 }

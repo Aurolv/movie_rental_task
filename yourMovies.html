@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your movies</title>
+    <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <h1 class="header__title">Movie rental</h1>
+    </header>
+
+    <main class="page__content">
+        <nav class="nav">
+            <a class="nav__link" href="home.html">Home</a>
+            <a class="nav__link nav__link--active" href="yourMovies.html">Your movies</a>
+            <a class="nav__link" href="profile.html">Profile</a>
+        </nav>
+
+        <section class="movies-card">
+            <h2 class="movies-card__title">Your movies</h2>
+
+            <div class="movies-card__table-wrapper">
+                <table class="movies-table">
+                    <thead>
+                        <tr>
+                            <th class="movies-table__head">Name</th>
+                            <th class="movies-table__head">Genre</th>
+                            <th class="movies-table__head">Time</th>
+                            <th class="movies-table__head">Price</th>
+                            <th class="movies-table__head"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="movies-table__row">
+                            <td class="movies-table__cell">Batman</td>
+                            <td class="movies-table__cell">Action</td>
+                            <td class="movies-table__cell">
+                                <div class="time-stepper">
+                                    <button class="time-stepper__button" type="button" aria-label="Decrease time">&lt;</button>
+                                    <span class="time-stepper__value">12h</span>
+                                    <button class="time-stepper__button" type="button" aria-label="Increase time">&gt;</button>
+                                </div>
+                            </td>
+                            <td class="movies-table__cell">4.55$</td>
+                            <td class="movies-table__action">
+                                <button class="button button--red movies-table__button" type="button">Remove</button>
+                            </td>
+                        </tr>
+                        <tr class="movies-table__row">
+                            <td class="movies-table__cell">Batman</td>
+                            <td class="movies-table__cell">Action</td>
+                            <td class="movies-table__cell">
+                                <div class="time-stepper">
+                                    <button class="time-stepper__button" type="button" aria-label="Decrease time">&lt;</button>
+                                    <span class="time-stepper__value">12h</span>
+                                    <button class="time-stepper__button" type="button" aria-label="Increase time">&gt;</button>
+                                </div>
+                            </td>
+                            <td class="movies-table__cell">4.55$</td>
+                            <td class="movies-table__action">
+                                <button class="button button--red movies-table__button" type="button">Remove</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">Made by: Alekss Bebrišs-Fedotovs</p>
+        <p class="footer__text">2026</p>
+    </footer>
+</body>
+</html>
