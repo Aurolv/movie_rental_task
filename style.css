@@ -1,0 +1,118 @@
+:root {
+    --dark-button: #363636;
+    --red-button: #C93333;
+    --dark-text: #000000;
+    --bright-text: #FFFFFF;
+    --background: #D9D9D9;
+    --card-bg: #FCFCFC;
+    --input-bg: #EFEFEF;
+
+    --space-xs: 0.25rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-xxl: 7.5rem;
+
+    --font-sm: 0.75rem;
+    --font-md: 0.875rem;
+    --font-lg: 1rem;
+    --font-xl: 1.75rem;
+
+    --radius-md: 1.25rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter", sans-serif;
+    background: var(--background);
+    color: var(--dark-text);
+}
+
+.page__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    padding-bottom: var(--space-xxl);
+}
+
+.header__title {
+    margin: var(--space-lg) 0 var(--space-xl);
+    text-align: center;
+    font-size: var(--font-xl);
+    font-style: italic;
+    color: var(--bright-text);
+}
+
+.login-card {
+    width: 35%;
+    padding: var(--space-md) var(--space-lg);
+    background: var(--card-bg);
+    border-radius: var(--radius-md);
+}
+
+.login-card__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card__label {
+    margin-bottom: var(--space-xs);
+    font-size: var(--font-sm);
+}
+
+.login-card__input {
+    width: 100%;
+    margin-bottom: var(--space-md);
+    padding: 0.3em 0.6em;
+    border: none;
+    background: var(--input-bg);
+    font-family: inherit;
+    font-size: var(--font-md);
+    color: var(--dark-text);
+}
+
+.login-card__button {
+    align-self: center;
+    width: 60%;
+}
+
+.button {
+    padding: 0.3em 0;
+    border: none;
+    border-radius: 1em;
+    background: var(--dark-button);
+    color: var(--bright-text);
+    font-family: inherit;
+    font-size: var(--font-lg);
+    cursor: pointer;
+}
+
+.footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 5.5rem;
+    padding: 0 var(--space-lg) var(--space-md);
+    background: var(--dark-button);
+    color: var(--bright-text);
+}
+
+.footer__text {
+    font-size: var(--font-md);
+}
+
+@media (max-width: 768px) {
+    .login-card {
+        width: 80%;
+    }
+}
