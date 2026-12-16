@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+    <header class="header">
+        <h1 class="header__title">Movie rental</h1>
+    </header>
+
+    <main class="page__content">
+        <section class="login-card">
+            <form class="login-card__form" id="login-form">
+                <label class="login-card__label" for="login-email">Email</label>
+                <input class="login-card__input" type="email" id="login-email" name="email" placeholder="email" required>
+
+                <label class="login-card__label" for="login-password">Password</label>
+                <input class="login-card__input" type="password" id="login-password" name="password" placeholder="password" required>
+
+                <button class="button login-card__button" type="submit">Sign in</button>
+            </form>
+        </section>
+
+        <section class="login-card">
+            <form class="login-card__form" id="register-form">
+                <label class="login-card__label" for="reg-name">Name</label>
+                <input class="login-card__input" type="text" id="reg-name" name="name" placeholder="name" required>
+
+                <label class="login-card__label" for="reg-surname">Surname</label>
+                <input class="login-card__input" type="text" id="reg-surname" name="surname" placeholder="surname" required>
+
+                <label class="login-card__label" for="reg-email">Email</label>
+                <input class="login-card__input" type="email" id="reg-email" name="email" placeholder="email" required>
+
+                <label class="login-card__label" for="reg-email-again">Email again</label>
+                <input class="login-card__input" type="email" id="reg-email-again" name="email_again" placeholder="email" required>
+
+                <label class="login-card__label" for="reg-password">Password</label>
+                <input class="login-card__input" type="password" id="reg-password" name="password" placeholder="password" required>
+
+                <label class="login-card__label" for="reg-password-again">Password again</label>
+                <input class="login-card__input" type="password" id="reg-password-again" name="password_again" placeholder="password" required>
+
+                <button class="button login-card__button" type="submit">Register</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">Made by: Alekss Bebrišs-Fedotovs</p>
+        <p class="footer__text">2026</p>
+    </footer>
+</body>
+</html>
