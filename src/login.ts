@@ -1,3 +1,7 @@
+if (currentUser) {
+    window.location.replace("home.html");
+}
+
 const loginForm = document.getElementById("login-form") as HTMLFormElement;
 const loginEmail = document.getElementById("login-email") as HTMLInputElement;
 const loginEmailError = document.getElementById("login-email-error") as HTMLElement;
@@ -25,7 +29,17 @@ loginForm.addEventListener("submit", (event) => {
         isValid = false;
     }
 
-    if (isValid) {
-        window.location.href = "home.html";
+    if (!isValid) {
+        return;
     }
+
+    const user = users.find((user) => user.email === loginEmail.value && user.password === loginPassword.value);
+
+    if (!user) {
+        loginPasswordError.textContent = "Wrong email or password";
+        return;
+    }
+
+    saveCurrentUser(user);
+    window.location.href = "home.html";
 });

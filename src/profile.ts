@@ -1,22 +1,18 @@
-const user = {
-    name: "John",
-    surname: "Newman",
-    email: "john.newman@mail.com",
-};
-
 const profileName = document.getElementById("profile-name") as HTMLElement;
 const profileSurname = document.getElementById("profile-surname") as HTMLElement;
 const profileEmail = document.getElementById("profile-email") as HTMLElement;
 const resetEmailButton = document.getElementById("reset-email") as HTMLButtonElement;
 
-profileName.textContent = user.name;
-profileSurname.textContent = user.surname;
-profileEmail.textContent = user.email;
+if (currentUser) {
+    profileName.textContent = currentUser.name;
+    profileSurname.textContent = currentUser.surname;
+    profileEmail.textContent = currentUser.email;
+}
 
 resetEmailButton.addEventListener("click", () => {
     const input = prompt("Enter your new email");
 
-    if (input === null) {
+    if (input === null || !currentUser) {
         return;
     }
 
@@ -27,6 +23,13 @@ resetEmailButton.addEventListener("click", () => {
         return;
     }
 
-    user.email = newEmail;
-    profileEmail.textContent = user.email;
+    if (users.find((user) => user.email === newEmail)) {
+        alert("This email is already registered");
+        return;
+    }
+
+    currentUser.email = newEmail;
+    saveUsers();
+    saveCurrentUser(currentUser);
+    profileEmail.textContent = newEmail;
 });

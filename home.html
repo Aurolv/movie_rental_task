@@ -6,8 +6,11 @@
     <title>Home</title>
     <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="dist/users.js"></script>
+    <script src="dist/requireLogin.js"></script>
     <script src="dist/movies.js" defer></script>
     <script src="dist/home.js" defer></script>
+    <script src="dist/logout.js" defer></script>
 </head>
 <body class="page">
     <header class="header">
@@ -19,6 +22,7 @@
             <a class="nav__link nav__link--active" href="home.html">Home</a>
             <a class="nav__link" href="yourMovies.html">Your movies</a>
             <a class="nav__link" href="profile.html">Profile</a>
+            <button class="button button--red nav__logout" type="button" id="logout">Logout</button>
         </nav>
 
         <section class="movies-card">
