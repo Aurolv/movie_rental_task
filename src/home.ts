@@ -5,7 +5,8 @@ function rentMovie(movie: Movie): void {
         return;
     }
 
-    yourMovies.push(movie);
+    yourMovies.push({ ...movie });
+    saveYourMovies();
     movie.stock--;
     renderMovies();
 }
