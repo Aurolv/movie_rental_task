@@ -110,7 +110,8 @@
     cursor: pointer;
 }
 
-.button:disabled {
+.button:disabled,
+.time-stepper__button:disabled {
     cursor: not-allowed;
 }
 

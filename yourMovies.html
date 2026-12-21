@@ -6,6 +6,8 @@
     <title>Your movies</title>
     <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="dist/movies.js" defer></script>
+    <script src="dist/yourMovies.js" defer></script>
 </head>
 <body class="page">
     <header class="header">
@@ -33,38 +35,7 @@
                             <th class="movies-table__head"></th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr class="movies-table__row">
-                            <td class="movies-table__cell">Batman</td>
-                            <td class="movies-table__cell">Action</td>
-                            <td class="movies-table__cell">
-                                <div class="time-stepper">
-                                    <button class="time-stepper__button" type="button" aria-label="Decrease time">&lt;</button>
-                                    <span class="time-stepper__value">12h</span>
-                                    <button class="time-stepper__button" type="button" aria-label="Increase time">&gt;</button>
-                                </div>
-                            </td>
-                            <td class="movies-table__cell">4.55$</td>
-                            <td class="movies-table__action">
-                                <button class="button button--red movies-table__button" type="button">Remove</button>
-                            </td>
-                        </tr>
-                        <tr class="movies-table__row">
-                            <td class="movies-table__cell">Batman</td>
-                            <td class="movies-table__cell">Action</td>
-                            <td class="movies-table__cell">
-                                <div class="time-stepper">
-                                    <button class="time-stepper__button" type="button" aria-label="Decrease time">&lt;</button>
-                                    <span class="time-stepper__value">12h</span>
-                                    <button class="time-stepper__button" type="button" aria-label="Increase time">&gt;</button>
-                                </div>
-                            </td>
-                            <td class="movies-table__cell">4.55$</td>
-                            <td class="movies-table__action">
-                                <button class="button button--red movies-table__button" type="button">Remove</button>
-                            </td>
-                        </tr>
-                    </tbody>
+                    <tbody id="your-movie-list"></tbody>
                 </table>
             </div>
         </section>
