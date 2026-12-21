@@ -1,0 +1,11 @@
+{
+  "name": "movie-rental",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
