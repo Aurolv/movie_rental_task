@@ -82,6 +82,16 @@
     color: var(--dark-text);
 }
 
+.login-card__error {
+    margin: calc(-1 * var(--space-sm)) 0 var(--space-md);
+    font-size: var(--font-sm);
+    color: var(--red-button);
+}
+
+.login-card__error:empty {
+    display: none;
+}
+
 .login-card__button {
     align-self: center;
     width: 60%;
