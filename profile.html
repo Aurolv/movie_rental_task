@@ -6,6 +6,8 @@
     <title>Profile</title>
     <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="dist/validation.js" defer></script>
+    <script src="dist/profile.js" defer></script>
 </head>
 <body class="page">
     <header class="header">
@@ -26,13 +28,13 @@
                 <img class="profile-card__avatar" src="media/avatar.svg" alt="User avatar">
 
                 <ul class="profile-card__info">
-                    <li class="profile-card__info-item"><b>Name:</b> John</li>
-                    <li class="profile-card__info-item"><b>Surname:</b> Newman</li>
-                    <li class="profile-card__info-item"><b>Email:</b> john.newman@mail.com</li>
+                    <li class="profile-card__info-item"><b>Name:</b> <span id="profile-name"></span></li>
+                    <li class="profile-card__info-item"><b>Surname:</b> <span id="profile-surname"></span></li>
+                    <li class="profile-card__info-item"><b>Email:</b> <span id="profile-email"></span></li>
                 </ul>
 
                 <button class="button profile-card__button" type="button">Reset password</button>
-                <button class="button profile-card__button" type="button">Reset email</button>
+                <button class="button profile-card__button" type="button" id="reset-email">Reset email</button>
             </div>
         </section>
     </main>
