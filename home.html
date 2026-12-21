@@ -6,6 +6,8 @@
     <title>Home</title>
     <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="dist/movies.js" defer></script>
+    <script src="dist/home.js" defer></script>
 </head>
 <body class="page">
     <header class="header">
@@ -33,52 +35,7 @@
                             <th class="movies-table__head"></th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr class="movies-table__row">
-                            <td class="movies-table__cell">Batman</td>
-                            <td class="movies-table__cell">Action</td>
-                            <td class="movies-table__cell">4.55$</td>
-                            <td class="movies-table__cell movies-table__cell--center">
-                                <img class="stock-icon" src="media/check_green.png" alt="In stock">
-                            </td>
-                            <td class="movies-table__action">
-                                <button class="button movies-table__button" type="button">Rent</button>
-                            </td>
-                        </tr>
-                        <tr class="movies-table__row">
-                            <td class="movies-table__cell">Batman</td>
-                            <td class="movies-table__cell">Action</td>
-                            <td class="movies-table__cell">4.55$</td>
-                            <td class="movies-table__cell movies-table__cell--center">
-                                <img class="stock-icon" src="media/check_green.png" alt="In stock">
-                            </td>
-                            <td class="movies-table__action">
-                                <button class="button movies-table__button" type="button">Rent</button>
-                            </td>
-                        </tr>
-                        <tr class="movies-table__row">
-                            <td class="movies-table__cell">Batman</td>
-                            <td class="movies-table__cell">Action</td>
-                            <td class="movies-table__cell">4.55$</td>
-                            <td class="movies-table__cell movies-table__cell--center">
-                                <img class="stock-icon" src="media/check_green.png" alt="In stock">
-                            </td>
-                            <td class="movies-table__action">
-                                <button class="button movies-table__button" type="button">Rent</button>
-                            </td>
-                        </tr>
-                        <tr class="movies-table__row">
-                            <td class="movies-table__cell">Batman</td>
-                            <td class="movies-table__cell">Action</td>
-                            <td class="movies-table__cell">4.55$</td>
-                            <td class="movies-table__cell movies-table__cell--center">
-                                <img class="stock-icon" src="media/cross_red.png" alt="Out of stock">
-                            </td>
-                            <td class="movies-table__action">
-                                <button class="button movies-table__button" type="button">Rent</button>
-                            </td>
-                        </tr>
-                    </tbody>
+                    <tbody id="movie-list"></tbody>
                 </table>
             </div>
         </section>

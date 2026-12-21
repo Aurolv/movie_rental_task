@@ -110,6 +110,10 @@
     cursor: pointer;
 }
 
+.button:disabled {
+    cursor: not-allowed;
+}
+
 .button--red {
     background: var(--red-button);
 }
