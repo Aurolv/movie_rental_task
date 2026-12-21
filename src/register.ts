@@ -45,6 +45,9 @@ registerForm.addEventListener("submit", (event) => {
     } else if (!EMAIL_PATTERN.test(regEmail.value)) {
         regEmailError.textContent = "Please enter a valid email, e.g. name@mail.com";
         isValid = false;
+    } else if (users.find((user) => user.email === regEmail.value)) {
+        regEmailError.textContent = "This email is already registered";
+        isValid = false;
     }
 
     if (regEmailAgain.value === "") {
@@ -72,6 +75,11 @@ registerForm.addEventListener("submit", (event) => {
     }
 
     if (isValid) {
+        const newUser: User = { name, surname, email: regEmail.value, password: regPassword.value, yourMovies: [] };
+
+        users.push(newUser);
+        saveUsers();
+        saveCurrentUser(newUser);
         window.location.href = "home.html";
     }
 });

@@ -21,22 +21,21 @@ const MIN_HOURS = 12;
 const MAX_HOURS = 168;
 const STEP_HOURS = 12;
 
-const yourMovies: Movie[] = JSON.parse(localStorage.getItem("yourMovies") ?? "[]");
+const yourMovies: Movie[] = currentUser ? currentUser.yourMovies : [];
 
 function saveYourMovies(): void {
-    localStorage.setItem("yourMovies", JSON.stringify(yourMovies));
-}
-
-for (const rented of yourMovies) {
-    const movie = movies.find((movie) => movie.name === rented.name);
-
-    if (movie) {
-        movie.stock--;
+    if (currentUser) {
+        saveUsers();
+        saveCurrentUser(currentUser);
     }
 }
 
-window.addEventListener("pageshow", (event) => {
-    if (event.persisted) {
-        window.location.reload();
+for (const user of users) {
+    for (const rented of user.yourMovies) {
+        const movie = movies.find((movie) => movie.name === rented.name);
+
+        if (movie) {
+            movie.stock--;
+        }
     }
-});
+}
