@@ -6,6 +6,9 @@
     <title>Login</title>
     <link href="https://fonts.googleapis.com/css?family=Inter" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="dist/validation.js" defer></script>
+    <script src="dist/login.js" defer></script>
+    <script src="dist/register.js" defer></script>
 </head>
 <body class="page">
     <header class="header">
@@ -14,38 +17,46 @@
 
     <main class="page__content">
         <section class="login-card">
-            <form class="login-card__form" id="login-form">
+            <form class="login-card__form" id="login-form" method="post" novalidate>
                 <label class="login-card__label" for="login-email">Email</label>
-                <input class="login-card__input" type="email" id="login-email" name="email" placeholder="email" required>
+                <input class="login-card__input" type="email" id="login-email" name="email" placeholder="email" aria-describedby="login-email-error" required>
+                <p class="login-card__error" id="login-email-error" role="alert"></p>
 
                 <label class="login-card__label" for="login-password">Password</label>
-                <input class="login-card__input" type="password" id="login-password" name="password" placeholder="password" required>
+                <input class="login-card__input" type="password" id="login-password" name="password" placeholder="password" aria-describedby="login-password-error" required>
+                <p class="login-card__error" id="login-password-error" role="alert"></p>
 
-                <a class="button login-card__button" href="home.html">Sign in</a>
+                <button class="button login-card__button" type="submit">Sign in</button>
             </form>
         </section>
 
         <section class="login-card">
-            <form class="login-card__form" id="register-form">
+            <form class="login-card__form" id="register-form" method="post" novalidate>
                 <label class="login-card__label" for="reg-name">Name</label>
-                <input class="login-card__input" type="text" id="reg-name" name="name" placeholder="name" required>
+                <input class="login-card__input" type="text" id="reg-name" name="name" placeholder="name" aria-describedby="reg-name-error" required>
+                <p class="login-card__error" id="reg-name-error" role="alert"></p>
 
                 <label class="login-card__label" for="reg-surname">Surname</label>
-                <input class="login-card__input" type="text" id="reg-surname" name="surname" placeholder="surname" required>
+                <input class="login-card__input" type="text" id="reg-surname" name="surname" placeholder="surname" aria-describedby="reg-surname-error">
+                <p class="login-card__error" id="reg-surname-error" role="alert"></p>
 
                 <label class="login-card__label" for="reg-email">Email</label>
-                <input class="login-card__input" type="email" id="reg-email" name="email" placeholder="email" required>
+                <input class="login-card__input" type="email" id="reg-email" name="email" placeholder="email" aria-describedby="reg-email-error" required>
+                <p class="login-card__error" id="reg-email-error" role="alert"></p>
 
                 <label class="login-card__label" for="reg-email-again">Email again</label>
-                <input class="login-card__input" type="email" id="reg-email-again" name="email_again" placeholder="email" required>
+                <input class="login-card__input" type="email" id="reg-email-again" name="email_again" placeholder="email" aria-describedby="reg-email-again-error" required>
+                <p class="login-card__error" id="reg-email-again-error" role="alert"></p>
 
                 <label class="login-card__label" for="reg-password">Password</label>
-                <input class="login-card__input" type="password" id="reg-password" name="password" placeholder="password" required>
+                <input class="login-card__input" type="password" id="reg-password" name="password" placeholder="password" aria-describedby="reg-password-error" required>
+                <p class="login-card__error" id="reg-password-error" role="alert"></p>
 
                 <label class="login-card__label" for="reg-password-again">Password again</label>
-                <input class="login-card__input" type="password" id="reg-password-again" name="password_again" placeholder="password" required>
+                <input class="login-card__input" type="password" id="reg-password-again" name="password_again" placeholder="password" aria-describedby="reg-password-again-error" required>
+                <p class="login-card__error" id="reg-password-again-error" role="alert"></p>
 
-                <a class="button login-card__button" href="home.html">Register</a>
+                <button class="button login-card__button" type="submit">Register</button>
             </form>
         </section>
     </main>
